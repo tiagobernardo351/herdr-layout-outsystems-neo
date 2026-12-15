@@ -21,7 +21,7 @@ const FLAKES = Array.from({ length: 34 }, (_, i) => ({
   opacity: 0.45 + (i % 4) * 0.15,
 }));
 
-const icon = (p) => p?.icon ? (p.tint ? svg(p.icon).text_color(p.color ?? INK) : image(p.icon)).size(15) : div().size(15);
+const icon = (p) => p?.icon ? (p.tint ? svg(p.icon).text_color(INK) : image(p.icon)).size(15) : div().size(15);
 
 export default class RangerFactory extends View {
   ranger(a) {
