@@ -53,7 +53,8 @@ export default class NeoFactory extends View {
           .text_size(12).font_weight(800).text_color(RED)
           .child("!").child(icon(a.program)).child(a.program?.name ?? "agent"))))
       .child(cell)
-      .child(div().mt(4).px(8).py(1).rounded(6).bg("#ffffffd9").text_size(12).font_weight(700).text_color(INK).child(a.tab_name));
+      .child(h_flex().mt(4).px(8).py(1).gap(5).items_center().rounded(6).bg("#ffffffd9").text_size(12).font_weight(700).text_color(INK)
+        .child(icon(a.program)).child(a.tab_name));
   }
 
   render() {
