@@ -4,6 +4,8 @@ A Herdr desktop app layout: your coding agents as Neo, the OutSystems mascot,
 wearing a Santa hat in a snowy low-code factory at night. Click a Neo to focus
 that agent; its terminals fill the bottom of the window.
 
+![Neo Factory layout in Herdr](docs/screenshot.png)
+
 | Agent status | What Neo does |
 | --- | --- |
 | working | walks back and forth; the conveyor gears turn |
@@ -39,4 +41,9 @@ https://herdr.dev/gallery/#share
 Popular layouts for inspiration:
 
 1. [skillshare](https://herdr.dev/layouts/runkids/skillshare--herdr--skillshare/) by runkids
+
+   ![skillshare layout](docs/skillshare.png)
+
 2. [herdr-powertools](https://herdr.dev/layouts/stefanoginella/herdr-powertools/) by stefanoginella
+
+   ![herdr-powertools layout](docs/herdr-powertools.png)
