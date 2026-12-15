@@ -9,6 +9,8 @@
     { "id": "neo-terminals", "type": "block", "size": { "weight": 1 }, "padding": [10, 10], "background": "#16213a",
       "content": { "tab": "active", "pane": { "gap": 10, "radius": 6, "lone": true, "background": "#141b2c",
         "border": { "width": 2, "color": "#2a3550" }, "focus": { "width": 2, "color": "#c8102e" } } }
-    }
+    },
+    { "id": "neo-footer", "type": "block", "size": { "px": 32 }, "background": "#141b2c",
+      "content": { "mod": "sheet-side", "props": { "part": "foot" } } }
   ]
 }

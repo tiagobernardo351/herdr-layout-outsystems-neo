@@ -13,8 +13,10 @@ that agent; its terminals fill the bottom of the window.
 
 ## Files
 
-- `layouts/neo-factory.json`: three bands: the factory scene, a red rail
-  (`space / tab`, "THE ASSEMBLY LINE"), and the active tab's terminals (no pane headers).
+- `layouts/neo-factory.json`: four bands: the factory scene, a red rail
+  (`space / tab`, "THE ASSEMBLY LINE"), the active tab's terminals (no pane headers),
+  and a footer reusing Herdr's own `sheet-side` footer: the machines picker (left)
+  and the settings cog (right), exactly as in the default layout.
 - `mods/neo-factory/main.js`: draws the scene and the rail.
 - `mods/neo-factory/neo.webp`: the official OutSystems Neo image, unchanged
   (source: https://www.outsystems.com/mascot). Neo is an OutSystems trademark;
