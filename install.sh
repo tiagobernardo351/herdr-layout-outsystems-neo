@@ -1,12 +1,16 @@
 #!/usr/bin/env bash
-# Copies the Neo Factory layout and mod into the Herdr desktop app's home and shows it.
+# Copies the layouts and mods into the Herdr desktop app's home and shows one.
+# Usage: bash install.sh [neo-factory|ranger-factory]   (default: neo-factory)
 set -euo pipefail
 here="$(cd "$(dirname "$0")" && pwd)"
 home="${HERDR_APP_HOME:-$HOME/.config/herdr-app}"
 app="$(command -v herdr-app || echo "${LOCALAPPDATA:-}/Programs/herdr-app/herdr-app")"
+show="${1:-neo-factory}"
 mkdir -p "$home/layouts" "$home/mods"
-cp "$here/layouts/neo-factory.json" "$home/layouts/"
-rm -rf "$home/mods/neo-factory"
-cp -r "$here/mods/neo-factory" "$home/mods/"
-"$app" check "$home/mods/neo-factory"
-"$app" do layout.switch --name neo-factory
+for name in neo-factory ranger-factory; do
+  cp "$here/layouts/$name.json" "$home/layouts/"
+  rm -rf "$home/mods/$name"
+  cp -r "$here/mods/$name" "$home/mods/"
+  "$app" check "$home/mods/$name"
+done
+"$app" do layout.switch --name "$show"
