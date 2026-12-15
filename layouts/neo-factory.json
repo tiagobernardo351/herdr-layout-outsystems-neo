@@ -1,5 +1,5 @@
 {
-  "id": "neo-root", "type": "column", "titlebar": "none", "theme": "graphite",
+  "id": "neo-root", "type": "column", "theme": "graphite",
   "font_size": 13, "ui_font": "Geist", "background": "#c8102e",
   "colors": { "background": "#141b2c", "foreground": "#e8ecf3", "accent": "#c8102e", "border": "#2a3550" },
   "terminal_padding": [10, 12], "resizable": false,
