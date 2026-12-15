@@ -28,3 +28,13 @@ PowerShell: `./install.ps1` · Git Bash: `bash install.sh`
 Both copy the layout and mod into `~/.config/herdr-app` (or `$HERDR_APP_HOME`),
 check the mod and switch to it. Herdr must be open for the switch.
 `Ctrl+Shift+L` cycles layouts; `herdr-app do layout.switch --name main` goes back.
+
+## Create and share your own layout
+
+Build your own Herdr layout and share it with the community on the gallery:
+https://herdr.dev/gallery/#share
+
+Popular layouts for inspiration:
+
+1. [skillshare](https://herdr.dev/layouts/runkids/skillshare--herdr--skillshare/) by runkids
+2. [herdr-powertools](https://herdr.dev/layouts/stefanoginella/herdr-powertools/) by stefanoginella
